@@ -1,0 +1,1 @@
+# ammartech-licence
